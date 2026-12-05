@@ -6,6 +6,13 @@ All notable changes are listed here. The format follows
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-12-05
+
+### Security
+
+- Dependency updates: `rustls` 0.23.46, `rustls-webpki` 0.103.16, `cookie` 0.18.3 and
+  Vite 8.3.5. No change to how archives are read or written.
+
 ## [1.2.0] - 2026-10-11
 
 First public release. Versions before 1.2.0 were distributed privately; their notes
@@ -91,5 +98,6 @@ First release.
 - Release builds unwind on panic so a failed request does not take unsaved work with it.
 - A document undone back to its saved state is no longer reported as modified.
 
-[Unreleased]: https://github.com/Talkdedsec/tlk-rpf/compare/v1.2.0...HEAD
+[Unreleased]: https://github.com/Talkdedsec/tlk-rpf/compare/v1.2.1...HEAD
+[1.2.1]: https://github.com/Talkdedsec/tlk-rpf/releases/tag/v1.2.1
 [1.2.0]: https://github.com/Talkdedsec/tlk-rpf/releases/tag/v1.2.0

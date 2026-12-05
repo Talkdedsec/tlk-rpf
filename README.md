@@ -166,8 +166,8 @@ Texture edits never re-layout a resource. Same-size replacements are written in 
 | --- | --- |
 | Version | [Releases](https://github.com/Talkdedsec/tlk-rpf/releases) and `src-tauri/tauri.conf.json` |
 | Changes | [CHANGELOG.md](CHANGELOG.md) |
-| Integrity | `SHA256SUMS.txt` attached to each release; check with `Get-FileHash .\tlk-rpf_1.2.0_x64-setup.exe -Algorithm SHA256` |
-| Source | The release tag, for example `v1.2.0` |
+| Integrity | `SHA256SUMS.txt` attached to each release; check with `Get-FileHash .\tlk-rpf_1.2.1_x64-setup.exe -Algorithm SHA256` |
+| Source | The release tag, for example `v1.2.1` |
 | Build | Built locally with the commands under [Build from source](#build-from-source); CI builds every tag with the same commands |
 
 ## Project map
