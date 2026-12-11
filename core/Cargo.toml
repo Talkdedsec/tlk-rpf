@@ -1,6 +1,6 @@
 [package]
 name = "tlk-rpf-core"
-version = "1.2.0"
+version = "1.2.1"
 edition = "2024"
 description = "RPF7/RSC7 archive and GTA V resource (ytd, ydr, ypt, gfx, meta) reading and in-place editing for tlk-rpf"
 authors = ["Talkdedsec"]

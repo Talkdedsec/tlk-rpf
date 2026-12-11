@@ -152,8 +152,8 @@ Doku düzenlemeleri bir kaynağın düzenini baştan kurmaz. Aynı boyutta deği
 | --- | --- |
 | Sürüm | [Sürümler](https://github.com/Talkdedsec/tlk-rpf/releases) ve `src-tauri/tauri.conf.json` |
 | Değişiklikler | [CHANGELOG.md](CHANGELOG.md) |
-| Bütünlük | Her sürüme ekli `SHA256SUMS.txt`; `Get-FileHash .\tlk-rpf_1.2.0_x64-setup.exe -Algorithm SHA256` |
-| Kaynak | Sürüm etiketi, ör. `v1.2.0` |
+| Bütünlük | Her sürüme ekli `SHA256SUMS.txt`; `Get-FileHash .\tlk-rpf_1.2.1_x64-setup.exe -Algorithm SHA256` |
+| Kaynak | Sürüm etiketi, ör. `v1.2.1` |
 
 ## Yol haritası
 
